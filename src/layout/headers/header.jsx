@@ -6,6 +6,8 @@ import { useDispatch, useSelector } from "react-redux";
 import Menus from "./header-com/menus";
 import useSticky from "@/hooks/use-sticky";
 import logo from "@assets/img/logo/logo.svg";
+import logo_dark_rumaira from '@assets/img/logo/rumairalogo.png';
+import logo_white_rumaira from '@assets/img/logo/rumairalogo-white.png';
 import useCartInfo from "@/hooks/use-cart-info";
 import OffCanvas from "@/components/common/off-canvas";
 import { openCartMini } from "@/redux/features/cartSlice";
@@ -55,7 +57,7 @@ const Header = () => {
                 <div className="col-xl-2 col-lg-2 col-md-4 col-6">
                   <div className="logo">
                     <Link href="/">
-                      <Image src={logo} alt="logo" />
+                      <Image src={logo_dark_rumaira} width={153} height={35} alt="logo" />
                     </Link>
                   </div>
                 </div>
